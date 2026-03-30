@@ -160,7 +160,7 @@
     "husky": "^9.1.7",
     "prettier": "^3.8.1",
     "ts-loader": "^9.5.1",
-    "typescript": "^5.3.3",
+    "typescript": "^6.0.2",
     "typescript-eslint": "^8.26.1",
     "vitest": "^3.2.4",
     "webpack": "^5.89.0",
